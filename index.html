@@ -1,3 +1,6 @@
+
+
+
 <!DOCTYPE html>
 <!-- saved from url=(0021)https://dzirital.top/ -->
 <html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
@@ -106,6 +109,17 @@ footer{margin-top:28px;font-size:.8rem;color:var(--muted);direction:ltr;font-fam
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes shine{0%{background-position:150% 0}45%,100%{background-position:-50% 0}}
 @media (max-width:480px){main{padding-left:16px;padding-right:16px}.phones{gap:12px}.phone{border-radius:14px;padding:5px}.screen{border-radius:10px}.phone::before{top:9px;height:8px}}
+.flow-title{font-size:1.15rem;margin:28px 0 14px}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:460px;margin:0 auto}
+.flow li{position:relative;text-align:center;padding:0 4px}
+.flow li+li::before{content:"";position:absolute;top:31px;right:calc(-50% + 36px);width:calc(100% - 72px);height:3px;background:repeating-linear-gradient(270deg,var(--green) 0 7px,transparent 7px 13px);animation:move .8s linear infinite}
+.flow i{display:flex;align-items:center;justify-content:center;width:64px;height:64px;margin:0 auto 10px;border-radius:50%;background:var(--navy);color:#fff;box-shadow:0 0 0 5px rgba(5,196,127,.18)}
+.flow li:last-child i{background:var(--green);color:var(--navy)}
+.flow svg{width:30px;height:30px}
+.flow b{display:block;font-size:clamp(.78rem,3.4vw,.95rem)}
+.flow span{display:block;font-size:clamp(.72rem,3vw,.82rem);color:var(--muted);margin-top:2px}
+@keyframes move{to{background-position:-13px 0}}
+@media (prefers-reduced-motion:reduce){.flow li::before{animation:none!important}}
 </style>
 </head>
 <body>
@@ -117,9 +131,15 @@ footer{margin-top:28px;font-size:.8rem;color:var(--muted);direction:ltr;font-fam
   </div>
   <section class="hero">
     <h1>تصميم صفحات الهبوط</h1>
-    <p>لزيادة الاحترافية في نشاطك التجاري أونلاين</p>
+    <p>صفحة هبوط احترافية تحوّل زوّار إعلاناتك إلى طلبات منظّمة، جاهزة للتوصيل</p>
   </section>
-  <div class="phones">
+  <h2 class="flow-title">كيف يصلك الطلب؟</h2>
+  <ol class="flow">
+    <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M9 7h6M9 11h6M10 18h4"/></svg></i><b>صفحة الهبوط</b><span>الزبون يطلب</span></li>
+    <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14.5h18M9 9v11"/></svg></i><b>Google Sheets</b><span>الطلب يُسجَّل</span></li>
+    <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h11v10H2zM13 10h4l4 4v2h-8"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></i><b>شركة التوصيل</b><span>الطلب يُشحن</span></li>
+  </ol>
+ <div class="phones">
     <figure class="phone"><div class="screen"><span>site1.jpg</span><img src="site1.webp" alt="صفحة هبوط 1" onerror="this.remove()"><a class="view" id="link1" href="https://athar-brand.online/" target="_blank" rel="noopener">مشاهدة الموقع</a></div></figure>
     <figure class="phone"><div class="screen"><span>site2.jpg</span><img src="site2.webp" alt="صفحة هبوط 2" onerror="this.remove()"><a class="view" id="link2" href="https://isolec.vercel.app/" target="_blank" rel="noopener">مشاهدة الموقع</a></div></figure>
     <figure class="phone"><div class="screen"><span>site3.jpg</span><img src="site3.webp" alt="صفحة هبوط 3" onerror="this.remove()"><a class="view" id="link3" href="https://chettwi.vercel.app/" target="_blank" rel="noopener">مشاهدة الموقع</a></div></figure>
